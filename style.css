@@ -1,0 +1,182 @@
+
+
+nav .nav-icon {
+    background-color: rgb(255, 123, 0);
+    border-radius: 50%;
+    padding: 10px 20px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+nav .image-circle {
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%;
+    border: 2px solid orange;
+    overflow: hidden; 
+}
+
+.image-circle img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    border-radius: 50%;
+}
+
+.meals-section{
+    background-color: rgb(250, 244, 221);
+}
+.box-width{
+    width:90%;
+    background-color: white;
+    margin:auto;
+    border-radius: 10px;
+    height:700px;
+    overflow:hidden;
+}
+.left-side{
+width:40%;
+}
+.review{
+    top:3%;
+    left:5%;
+}
+.details{
+    top:80%;
+    left:8%;
+}
+.right-side{
+width:70%;
+overflow:scroll;
+}
+.inter{
+color:rgb(1, 98, 1);
+background-color: rgb(221, 251, 221);
+padding:2px;
+top:2%;
+left:5%;
+font-size:12px;
+}
+.asian{
+color:rgb(0, 47, 255);
+background-color: rgb(212, 224, 249);
+padding:2px;
+top:2%;
+left:18%;
+font-size:12px;
+}
+
+.orange{
+      background-color: rgb(255, 239, 223);
+      color:rgb(255, 106, 0);
+   border-radius: 20%;
+    padding: 15px 25px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.orange:hover{
+    background-color: rgb(252, 208, 175);
+}
+.red-box{
+    background-color: rgb(243, 231, 231);
+    border-left:5px solid red;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius:20px;
+}
+.brown{
+    color:brown;
+}
+.right-side .nav{
+    --bs-nav-link-color:grey;
+}
+.right-side .nav:hover{
+    --bs-link-hover-color:rgb(75, 74, 74);
+}
+.ingred{
+    background-color:rgb(255, 251, 237); 
+    height:330px;
+    margin:auto;
+    border-radius:20px;
+    overflow:scroll;
+}
+.circle-no{
+    background-color: rgb(255, 119, 0);
+    padding:4px 10px;
+    border-radius:50%;
+}
+.try{
+    background-color: rgb(255, 106, 0);
+    color:white;
+    border-radius:10px;
+    border:2px solid transparent;
+    font-size:17px;
+
+}
+.orange-square{
+      background-color: rgb(255, 119, 0);
+      padding:10px 17px;
+      border-radius:10px;
+      font-size:20px;
+}
+.inst{
+    height:350px;
+    overflow:scroll;
+}
+.nutr{
+    border-radius:20px;
+    background-color: rgb(255, 251, 251);
+}
+.fire-icon{
+    background-color:rgb(248, 228, 211);
+    border-radius:10px;
+    padding:8px 18px;
+    color:rgb(255, 81, 0);
+}
+.dumb-icon{
+    background-color:rgb(211, 223, 248);
+    border-radius:10px;
+    padding:8px 18px;
+    color:rgb(0, 72, 255);
+}
+.wheat-icon{
+    background-color:rgb(248, 239, 211);
+    border-radius:10px;
+    padding:8px 18px;
+    color:rgb(255, 196, 0);
+}
+.drop-icon{
+    background-color:rgb(248, 211, 211);
+    border-radius:10px;
+    padding:8px 18px;
+    color:rgb(255, 17, 0);
+}
+.leaf-icon{
+    background-color:rgb(231, 248, 211);
+    border-radius:10px;
+    padding:8px 18px;
+    color:rgb(2, 112, 15);
+}
+.cube-icon{
+    background-color:rgb(248, 211, 238);
+    border-radius:10px;
+    padding:8px 18px;
+    color:rgb(202, 2, 92);
+}
+.check{
+    color:white;
+    background-color: rgb(255, 119, 0);
+    border-radius:50%;
+    padding:2px;
+}
+.orange-box{
+    background-color: rgb(251, 246, 237);
+    border-left:5px solid rgb(255, 183, 0);
+    border-top-left-radius: 20px;
+    border-bottom-left-radius:20px;
+    padding:10px;
+}
